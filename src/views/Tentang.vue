@@ -2,7 +2,7 @@
 const tim = [
   { nama: "Hendi Syaputra", bagian: "Beranda", foto: "/anggota/HENDI.jpeg" },
   {
-    nama: "Muhammad Mifhahul Hakim",
+    nama: "Muhammad Miftahul Hakim",
     bagian: "Profil Masjid",
     foto: "/anggota/HAKIM.jpeg",
   },
@@ -16,7 +16,7 @@ const tim = [
 const info = [
   ["Mata kuliah", "Praktikum Teknologi Imersif"],
   ["Dosen", "OCTADINO HARYADI,S.Kom., M.IP., M.Kom"],
-  ["Kampus", "Universitas Islam Riau", "Teknik Informatika"],
+  ["Kampus", "Universitas Islam Riau, Teknik Informatika"],
   ["Virtual tour", "Foto 360 derajat, disusun dengan 3DVista"],
   ["Web", "Vue dan Tailwind CSS"],
 ];
